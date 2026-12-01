@@ -1,0 +1,19 @@
+================================================================================
+ Trail Guide Agent - Evaluation Results
+================================================================================
+
+  Eval ID      : eval_47160aabc6144b7ebdc09c3db8546678
+  Run ID       : evalrun_0b38a70dac5145e58ee6744838328784
+  Total items  : 5
+  Errored items: 0
+  Scored items : 5
+
+Average Scores (1-5 scale, threshold: 3)
+  Intent Resolution: 4.80 (n=5)
+  Relevance        : 4.80 (n=5)
+  Groundedness     : 5.00 (n=5)
+
+Pass Rates (score >= 3)
+  Intent Resolution: 100.0%
+  Relevance        : 100.0%
+  Groundedness     : 100.0%
